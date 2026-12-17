@@ -49,7 +49,7 @@ For rollback, review `git revert <consolidation-commit-sha>` on a separate branc
 The unified repository was renamed from `Maximora-byte/icpctest` to `Maximora-byte/swu-computerscience`. GitHub redirects the old repository address; creating a new repository named `icpctest` would replace that redirect. Update existing local clones:
 
 ```sh
-git remote set-url origin https://github.com/Maximora-byte/swu-computerscience.git
+git remote set-url origin https://github.com/matchallcode/swu-computerscience.git
 ```
 
 改名前未启用 GitHub Pages，因此没有 Pages 地址需要迁移。仓库内工作流不含旧仓库名称引用；未修改工作流或其权限。旧 `swu-homework` 仓库仍保持不变。外部系统若按仓库名称匹配，需要另行改为新名称。

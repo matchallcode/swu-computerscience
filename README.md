@@ -12,7 +12,7 @@ One repository, two study directories, with Chinese–English documentation.
 ## 快速开始 / Quick start
 
 ```sh
-git clone https://github.com/Maximora-byte/swu-computerscience.git
+git clone https://github.com/matchallcode/swu-computerscience.git
 cd swu-computerscience
 ```
 
